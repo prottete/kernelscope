@@ -1,0 +1,20 @@
+[
+  {
+    "id": "7b052421155ecb05-cpu-8",
+    "source": "kernelscope",
+    "severity": "high",
+    "summary": "CPU above or at 85% for 5 samples. Peak 98%."
+  },
+  {
+    "id": "7b052421155ecb05-cpu-29",
+    "source": "kernelscope",
+    "severity": "medium",
+    "summary": "CPU above or at 85% for 3 samples. Peak 92%."
+  },
+  {
+    "id": "7b052421155ecb05-memory-41",
+    "source": "kernelscope",
+    "severity": "high",
+    "summary": "MEMORY above or at 85% for 7 samples. Peak 95%."
+  }
+]
